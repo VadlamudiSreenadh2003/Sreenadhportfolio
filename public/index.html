@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VADLAMUDI SREENADH - Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #e8fbe8;
+            margin: 0;
+        }
+
+        /* Main card wrapper */
+        .page-card {
+            background-color:floralwhite;
+            width: 85%;
+            margin: 30px auto;
+            border-radius: 20px;
+            padding-bottom: 40px;
+            box-shadow: 0 0 18px rgba(0, 90, 0, 0.3);
+            border: 4px solid #009900;
+        }
+
+        /* HEADER */
+        header {
+            background: #009900;
+            color: white;
+            text-align: center;
+            padding: 15px 10px;
+            border-radius: 16px 16px 0 0;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+            font-weight: 800;
+        }
+        header p {
+            font-size: 20px;
+            margin-top: 10px;
+        }
+
+        /* NAVIGATION */
+        .navbar {
+            text-align: center;
+            margin-top: 15px;
+            padding-bottom: 20px;
+        }
+        .navbar a {
+            font-size: 18px;
+            padding: 10px 25px;
+            border-radius: 30px;
+            border: 3px solid #009900;
+            color: #009900;
+            background: white;
+            margin: 8px;
+            transition: 0.3s;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .navbar a:hover,
+        .navbar a.active {
+            background: #009900;
+            color: #fff;
+        }
+
+        /* SECTIONS */
+        section {
+            display: none;
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+        }
+        .active-section {
+            display: block;
+        }
+
+        /* PAGE TITLE STYLE */
+        h2.page-title {
+            color: #009900;
+            font-size: 25px;
+            font-weight: bold;
+            border-bottom: 3px solid #009900;
+            padding-bottom: 8px;
+            margin-bottom: 25px;
+        }
+
+        /* INNER CARDS */
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 25px;
+            border: 3px solid #009900;
+            box-shadow: 0 0 12px rgba(0, 90, 0, 0.15);
+        }
+
+        /* SKILL TAGS */
+        .skill-badge {
+            display: inline-block;
+            padding: 6px 14px;
+            margin: 6px;
+            border-radius: 20px;
+            background: #009900;
+            color: white;
+            font-size: 14px;
+        }
+
+        ul {
+            line-height: 1.7;
+        }
+        
+    </style>
+</head>
+<body>
+
+<div class="page-card"> <!-- 👈 Large full-page card -->
+
+<header>
+    <h1>VADLAMUDI SREENADH</h1>
+    <p>Full Stack Developer</p>
+</header>
+
+<div class="navbar">
+    <a onclick="show('profile')" class="active">Profile</a>
+    <a onclick="show('education')">Education</a>
+    <a onclick="show('projects')">Projects</a>
+    <a onclick="show('contact')">Contact</a>
+</div>
+
+<!-- PROFILE SECTION -->
+<section id="profile" class="active-section">
+
+    <h2 class="page-title">PROFESSIONAL SUMMARY</h2>
+
+    <div class="card">
+        <h3>Career Objective</h3>
+        <p>
+        Eager to apply my skills in programming, problem-solving, and software development to real-world challenges, 
+        with a passion for learning emerging technologies and contributing to meaningful projects. Developed full stack 
+        applications, including E-Commerce’s (Spring Boot & React), an Online Coding Editor, and a Hotel Booking System, 
+        demonstrating comprehensive development expertise and responsive UI design. Proficient in Java, React, MySQL, 
+        Spring Boot, and RESTful API development, with hands-on experience in designing, building, and deploying end-to
+        end applications. Seeking to join a forward-thinking organization to leverage my technical proficiency and 
+        contribute to innovative software solutions. 
+        </p>
+    </div>
+
+    <h2 class="page-title">Skills</h2>
+
+      <div class="card">
+    <span class="skill-badge">Java</span>
+    <span class="skill-badge">JavaScript</span>
+    <span class="skill-badge">React.js</span>
+    <span class="skill-badge">Spring Boot</span>
+    
+    <span class="skill-badge">HTML & CSS</span>
+
+    <span class="skill-badge">MySQL</span>
+     <span class="skill-badge">Python</span>
+    <span class="skill-badge">MongoDB</span>
+
+    <span class="skill-badge">Microsoft PowerPoint</span>
+    <span class="skill-badge">Microsoft Word</span>
+
+    <span class="skill-badge">Teamwork</span>
+    <span class="skill-badge">Collaboration</span>
+    <span class="skill-badge">Problem-Solving</span>
+</div>
+
+    
+
+    <h2 class="page-title">EXPERIENCE</h2>
+
+     <div class="card">
+    <h3>Kodnest Technologies Pvt. Ltd – Bengaluru</h3>
+    <p><i>Intern –  Full Stack Developer </i></p>
+     
+    <!-- Added 5 lines below -->
+    <ul>
+        <li>Developed responsive web interfaces with HTML, CSS, and JavaScript and implemented RESTful APIs using Java and Spring Boot.</li>
+        <li>Designed database schemas and executed optimized queries with MySQL.</li>
+        <li>Collaborated with team members to deliver complete full stack solutions and resolve complex technical challenges.</li>
+        <li>Gained expertise in frontend-backend integration, REST API design, and agile development practices.</li>
+        <li>Strengthened problem-solving, debugging, and collaborative skills, while adhering to best practices for code optimization, documentation, and version control.</li>
+    </ul>
+</div>
+
+
+     <div class="card">
+    <h3>BIST Technology Pvt. Ltd – Hyderabad</h3>
+    <p><i>Intern – Embedded Systems </i></p>
+    <ul>
+        <li>Worked on Arduino, PIC microcontrollers, and sensor interfacing.</li>
+        <li>Developed sensor-based embedded systems for real-time monitoring and automation.</li>
+        <li>Implemented ADC, UART, and GPIO communication for hardware module integration.</li>
+        <li>Designed circuit connections and performed hardware debugging using multimeters and oscilloscopes.</li>
+        <li>Integrated relay modules, LCD displays, and fault-detection logic for control systems.</li>
+        <li>Gained hands-on experience in embedded C programming and system prototyping.</li>
+    </ul>
+</div>
+<div class="card">
+    <h3>Mahindra University – Hyderabad</h3>
+    <p><i>Intern </i></p>
+    <ul>
+        <li>Worked with EasyEDA for schematic design and PCB layout creation.</li>
+        <li>Hands-on experience with Arduino programming and hardware interfacing.</li>
+        <li>Designed and simulated circuits including sensors, microcontrollers, and digital components.</li>
+        <li>Built hardware prototypes for real-world embedded system applications.</li>
+        <li>Performed component-level testing and debugging of circuit designs.</li>
+        <li>Gained foundational knowledge of embedded C and basic electronics integration.</li>
+    </ul>
+</div>
+
+
+
+
+</section>
+
+<!-- EDUCATION SECTION -->
+<section id="education">
+    <h2 class="page-title">ACADEMIC BACKGROUND</h2>
+
+    <div class="card">
+        <h3>Bachelor of Technology (B.Tech)</h3>
+        <p><b>Electrical & Electronics Engineering</b></p>
+        <p>Sri Venkateswara Institute of Science and Technology, Kadapa (2021–2024)</p>
+        <p><b>Secured: 8.24 CGPA</b></p>
+    </div>
+
+    <div class="card">
+        <h3>Diploma</h3>
+        <p><b>Electrical & Electronics Engineering</b></p>
+        <p>GOVT Polytechnic, Vempalli (2018–2021)</p>
+        <p><b>Secured: 8.3 CGPA</b></p>
+    </div>
+
+    <div class="card">
+        <h3>SSC (10th)</h3>
+        <p>ZPHS (Boys) School Galiveedu (2017–2018)</p>
+        <p><b>GPA: 8.0 CGPA</b></p>
+    </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects">
+    <h2 class="page-title">PROJECTS</h2>
+
+     <div class="card">
+    <h3>E-commerce Platform</h3>
+    <p><b>Tech:</b> Java (Spring Boot), React.js, MySQL, JWT, HTML, CSS, JavaScript</p>
+    <ul>
+        <li>Developed a full-stack e-commerce platform enabling product browsing and purchasing.</li>
+        <li>Implemented real-time inventory management for accurate stock tracking.</li>
+        <li>Built backend services using Spring Boot & MySQL for efficient data processing.</li>
+        <li>Created a responsive React.js frontend for a seamless user experience.</li>
+        <li>Integrated JWT authentication and designed scalable architecture for secure APIs and smooth user management.</li>
+    </ul>
+</div>
+
+
+     <div class="card">
+        <h3>Weather Now Application</h3>
+        <p><b>Tech:</b> React, Weather API</p>
+        <ul>
+            <li>Developed real-time weather app fetching live data using external Weather API.</li>
+            <li>Displayed temperature, humidity, wind speed, and location-based forecasts.</li>
+            <li>Designed fully responsive UI for mobile and desktop screens.</li>
+            <li>Implemented error handling for invalid locations and API failures.</li>
+            <li>Enhanced performance using optimized state management and API call handling.</li>
+        </ul>
+    </div>
+     <div class="card">
+        <h3>Python Online Compiler</h3>
+        <p><b>Tech:</b> Python, Flask, HTML, CSS, JavaScript</p>
+        <ul>
+            <li>Built a web-based Python code editor and execution platform using Flask backend.</li>
+            <li>Implemented real-time code execution and output display in browser.</li>
+            <li>Designed an interactive UI supporting code input, run controls, and output console.</li>
+            <li>Handled execution errors and displayed compiler messages effectively.</li>
+            <li>Enhanced user experience with clean UI, fast execution, and responsive layout.</li>
+        </ul>
+    </div>
+    
+
+    
+     <div class="card">
+        <h3>Underground Cable Fault Detection System</h3>
+        <p><b>Tech:</b> Arduino, ADC, Relay Modules, LCD Display</p>
+        <ul>
+            <li>Built an Arduino-based system to detect underground cable faults using current sensing and ADC.</li>
+            <li>Integrated relay control and fault simulation to automate detection and isolation.</li>
+            <li>Displayed exact fault location on LCD for faster troubleshooting and repair.</li>
+            <li>Designed for reliability and low-maintenance in real-world electrical environments.</li>
+            <li>Gained hands-on experience in embedded systems, circuit design and hardware-software integration.</li>
+        </ul>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+ <section id="contact">
+    <h2 class="page-title">CONTACT</h2>
+
+    <div class="card">
+
+        <p><b>LinkedIn:</b>
+            <a href="https://linkedin.com/in/vadlamudi-sreenadh-2918bb2b4" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" 
+                alt="LinkedIn" width="35">
+            </a>
+        </p>
+
+        <p><b>GitHub:</b> 
+            <a href="https://github.com/VadlamudiSreenadh2003" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" 
+                alt="GitHub" width="35">
+            </a>
+        </p>
+
+        <p><b>📞 Phone:</b> 63000946517</p>
+        <p><b>✉ Email:</b> vadlamudisreenadh@gmail.com</p>
+
+    </div>
+
+</section>
+
+
+</section>
+
+</div> <!-- End of page card -->
+
+<script>
+function show(section) {
+    document.querySelectorAll("section").forEach(sec => sec.classList.remove("active-section"));
+    document.getElementById(section).classList.add("active-section");
+
+    document.querySelectorAll(".navbar a").forEach(btn => btn.classList.remove("active"));
+    event.target.classList.add("active");
+}
+</script>
+
+</body>
+</html>
